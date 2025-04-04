@@ -68,15 +68,25 @@ work in any major desktop browser.
 
 ## Studentenwerk
 
+**Sprint 9: The Web is for Everyone** 
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| Karima | [repository](https://github.com/Karima002/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-z6p6.onrender.com/)
+| Fatima H | [repository](https://github.com/fatimahilali/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-pmjw.onrender.com/) 
+| Tessa | [repository](https://github.com/Tindyy/the-web-is-for-everyone-interactive-functionality) | ~~[live site](...)~~ 
+| Safae | [repository](https://github.com/Safae-e/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-v7l9.onrender.com/) 
+| Renzo	| [repository](https://github.com/RenzoWille/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-d9vm.onrender.com/)
+
 **Sprint 8: Server-Side Rendering** 
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Karima | [repository](...) | [live site](...) 
-| Fatima H | [repository](...) | [live site](...) 
-| Tessa | [repository](...) | [live site](...) 
-| Safae | [repository](...) | [live site](...) 
-| Renzo	| [repository](...) | [live site](...) 
+| Karima | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Fatima H | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Tessa | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Safae | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Renzo	| ~~[repository](...)~~ | ~~[live site](...)~~ 
 
 **Sprint 5: Fix The Flow** 
 
